@@ -3,7 +3,7 @@
 # work that already has a home elsewhere (a repo, a lab page, a product site).
 # Copy this file to <your-id>.yaml; remove `url` to give it a page instead.
 name: Sample External Project
-categories: [Evaluation]
+categories: [Data Analysis]
 year: 2025
 status: Complete
 publish: Draft

@@ -12,7 +12,7 @@
 # url: set it to link the card to another site (e.g. a repo or a lab page)
 #   instead of making a page here; the card still shows and filters as usual.
 name: Sample Project
-categories: [Inference, On-device]
+categories: [Data Analysis]
 year: 2026
 status: In progress
 publish: Draft
