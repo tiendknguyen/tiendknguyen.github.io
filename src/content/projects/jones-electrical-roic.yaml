@@ -1,0 +1,14 @@
+name: "Jones Electrical Model with ROIC"
+categories: [Financial Modeling]
+year: 2024
+status: Complete
+featured: true
+publish: Publish
+tagline: "Financial model forecasting key financial statements and calculating Return on Invested Capital, with flexible adjustments for purchase discounts and line of credit changes."
+stack: [Excel, Financial Modeling]
+cover:
+  src: ./images/electric.jpg
+  alt: "Jones Electrical financial model"
+url: https://github.com/tiendknguyen/PortfolioProjects/blob/main/Jones%20Electrical%20model%20with%20ROIC.xlsx
+links:
+  source: https://github.com/tiendknguyen/PortfolioProjects/blob/main/Jones%20Electrical%20model%20with%20ROIC.xlsx

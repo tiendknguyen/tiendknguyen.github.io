@@ -1,0 +1,14 @@
+name: "Variance and Measures of Dispersion"
+categories: [Financial Modeling, Risk Analysis]
+year: 2024
+status: Complete
+featured: true
+publish: Publish
+tagline: "Analyzes financial data to measure dispersion using variance, standard deviation, and semivariance, assessing risk and return stability."
+stack: [Python, Jupyter]
+cover:
+  src: ./images/variance.jpg
+  alt: "Variance and dispersion analysis"
+url: https://github.com/tiendknguyen/PortfolioProjects/blob/main/variance-and-measures-of-dispersion.ipynb
+links:
+  source: https://github.com/tiendknguyen/PortfolioProjects/blob/main/variance-and-measures-of-dispersion.ipynb

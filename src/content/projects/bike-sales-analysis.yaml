@@ -1,0 +1,14 @@
+name: "Bike Sales Analysis with Excel"
+categories: [Data Analysis]
+year: 2023
+status: Complete
+featured: true
+publish: Publish
+tagline: "Uses VLOOKUP, PivotTables, charts, and slicers to simplify data cleaning and build an interactive dashboard."
+stack: [Excel, VLOOKUP, PivotTables]
+cover:
+  src: ./images/bikes.jpg
+  alt: "Bike sales analysis dashboard"
+url: https://github.com/tiendknguyen/PortfolioProjects/blob/4482b230684c1b028e9f5efd9cd5b3dba0df8ddd/Bike%20Sales%20Analysis.xlsx
+links:
+  source: https://github.com/tiendknguyen/PortfolioProjects/blob/4482b230684c1b028e9f5efd9cd5b3dba0df8ddd/Bike%20Sales%20Analysis.xlsx

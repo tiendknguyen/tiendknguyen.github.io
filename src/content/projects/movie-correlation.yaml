@@ -1,0 +1,14 @@
+name: "Movie Correlation with Python"
+categories: [Data Analysis]
+year: 2023
+status: Complete
+featured: true
+publish: Publish
+tagline: "Cleans film data with Pandas and NumPy, then uses scatterplots and heatmaps in Matplotlib to visualize correlations."
+stack: [Python, Pandas, NumPy, Matplotlib]
+cover:
+  src: ./images/movies.jpg
+  alt: "Movie data correlation visualization"
+url: https://github.com/tiendknguyen/PortfolioProjects/blob/4874e08cc8706654caef9bb670eb4036081bef64/Movie%20Correlation%20Project.ipynb
+links:
+  source: https://github.com/tiendknguyen/PortfolioProjects/blob/4874e08cc8706654caef9bb670eb4036081bef64/Movie%20Correlation%20Project.ipynb

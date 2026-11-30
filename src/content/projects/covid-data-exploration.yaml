@@ -1,0 +1,14 @@
+name: "COVID Data Exploration"
+categories: [Data Analysis]
+year: 2023
+status: Complete
+featured: true
+publish: Publish
+tagline: "Uses MySQL to analyze trends, statistics, and patterns, showing the impact of COVID-19 across different regions and timeframes."
+stack: [SQL, MySQL]
+cover:
+  src: ./images/covid.jpg
+  alt: "COVID-19 data exploration"
+url: https://github.com/tiendknguyen/PortfolioProjects/blob/48a179635b34de95f1e22c0c3c7312d9a098e307/COVID%20Data%20Exploration.sql
+links:
+  source: https://github.com/tiendknguyen/PortfolioProjects/blob/48a179635b34de95f1e22c0c3c7312d9a098e307/COVID%20Data%20Exploration.sql

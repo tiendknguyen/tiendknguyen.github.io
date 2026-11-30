@@ -1,7 +1,6 @@
 /* ==========================================================================
    SITE-WIDE CONTENT
-   Projects live in src/content/projects/*.yaml and experiments in
-   src/content/experiments/<id>/index.mdx. Everything else on the site is set here.
+   Projects live in src/content/projects/*.yaml. Everything else on the site is set here.
    ========================================================================== */
 
 export interface Link { label: string; url: string }
@@ -13,32 +12,29 @@ export const SKILLS_VISIBLE_PHONE = 2; // skill groups shown on phones before "S
 
 export const SITE = {
   owner: {
-    name: 'Minh Nguyen',
-    initials: 'MN',
-    email: 'minhbtnguyen.work@gmail.com',
-    role: 'Engineering',
-    company: 'BlackRock',
-    location: 'Philadelphia, PA',
+    name: 'Tien Nguyen',
+    initials: 'TN',
+    email: 'tiendknguyen@gmail.com',
+    role: 'FP&A',
+    company: 'Strategic Education Inc.',
+    location: 'Minneapolis, MN',
     openTo: 'Open to Bay Area, Seattle, Redmond, New York, and Boston', // optional; set to '' to hide
     /* Put the file in public/ and give its name, e.g. 'resume.pdf'. Empty hides
        every Resume link. An http(s) URL also works. */
-    resume: '',
+    resume: 'resume/Tien_Nguyen_Resume.docx',
     /* A file in src/assets/, e.g. 'headshot.jpg' (resized and served as WebP).
        Empty shows an initials monogram. */
     photo: 'photo.jpeg',
     links: [
-      { label: 'GitHub', url: 'https://github.com/minhbtnguyen' },
-      { label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=9Pg_ZTgAAAAJ&hl=en' },
-      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/minhbtnguyen/' },
-      { label: 'X', url: 'https://x.com/minhbtnguyen' }
+      { label: 'GitHub', url: 'https://github.com/tiendknguyen' },
+      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/tiendknguyen/' }
     ] as Link[]
   },
 
   home: {
-    headline: 'Production ML, end to end.',
-    intro: 'Agentic AI · MLOps · Research',
-    featuredTitle: 'Projects.',
-    latestTitle: 'Lab.'
+    headline: 'Strategic Finance, end to end.',
+    intro: 'Corporate Finance · Audit · Quantitative Analysis',
+    featuredTitle: 'Projects.'
   },
 
   projectsPage: {
@@ -46,14 +42,10 @@ export const SITE = {
     intro: 'Things I have built, and what I learned.'
   },
 
-  labPage: {
-    title: 'Lab.',
-    intro: 'Experiments log.'
-  },
-
   about: {
-    statement: 'At BlackRock since 2024, building ML and agentic systems for finance. Before that: Tesla, startups and research labs.', // optional; set to '' to remove
-    link: { label: 'Full experience on LinkedIn', url: 'https://www.linkedin.com/in/minhbtnguyen/' } as Link | undefined
+    statement: 'A sharp analytical mindset and a keen eye for detail.', // optional; set to '' to remove
+    body: 'Well versed in Python, Java, Excel, and SQL, I unlock the potential of complex datasets. Join me on this portfolio journey to discover how I apply my skills in finance, programming, and data analytics to uncover patterns and provide actionable insights!', // optional paragraph under the statement
+    link: { label: 'Full experience on LinkedIn', url: 'https://www.linkedin.com/in/tiendknguyen/' } as Link | undefined
   },
 
   /* Compact timeline in the About section, beside Skills. Dates as 'YYYY-MM'
@@ -61,31 +53,23 @@ export const SITE = {
      automatically, most recent first. Empty the list to hide the section. */
   experienceTitle: 'Experience',
   experience: [
-    { role: 'AI & ML Engineer II', org: 'BlackRock', team: 'Platform Engineering', location: 'Philadelphia, PA', start: '2024-05', end: '' },
-    { role: 'Software Engineer', org: 'Tesla', team: 'Automation & Data Systems', location: 'Fremont, CA', start: '2024-01', end: '2024-05' },
-    { role: 'Graduate Research Assistant', org: 'Virginia Tech', team: 'Department of Computer Science', location: 'Falls Church, VA', start: '2023-04', end: '2023-12' },
-    { role: 'Software Engineer', org: 'Homebase (YC W21)', location: 'Ho Chi Minh City, Vietnam', start: '2023-06', end: '2023-09' },
-    { role: 'Graduate Research Assistant', org: 'Virginia Tech', team: 'Commonwealth Cyber Initiative', location: 'Arlington, VA', start: '2021-05', end: '2022-08' },
-    { role: 'Research Assistant', org: 'Virginia Tech', team: 'Terrestrial Robotics Engineering & Controls Lab', location: 'Blacksburg, VA', start: '2021-09', end: '2022-05' },
-    { role: 'Machine Learning Engineer', org: 'Heron Systems (acquired by Shield AI)', team: 'Gamebreaker', location: 'Alexandria, VA', start: '2021-05', end: '2021-08' },
-    { role: 'Research Assistant', org: 'William & Mary', team: 'geoLab', location: 'Williamsburg, VA', start: '2020-09', end: '2021-05' },
-    { role: 'Research Assistant', org: 'Virginia Tech', team: 'Hybrid Electric Vehicle Team', location: 'Blacksburg, VA', start: '2020-09', end: '2021-05' },
-    { role: 'Teaching Assistant', org: 'Virginia Tech', team: 'ECE Department', location: 'Blacksburg, VA', start: '2020-09', end: '2021-05' },
-    { role: 'Research Assistant', org: 'Virginia Tech', team: 'Wireless Lab', location: 'Blacksburg, VA', start: '2020-05', end: '2020-08' }
+    { role: 'Financial Analyst', org: 'Strategic Education, Inc.', team: 'Rotation: Digital Analytics & FP&A', location: 'Minneapolis, MN', start: '2025-06', end: '' },
+    { role: 'Internal Audit Intern', org: 'Strategic Education, Inc.', team: 'IT Audit', location: 'Minneapolis, MN', start: '2024-06', end: '2025-05' },
+    { role: 'Research Intern', org: 'Centurion Financial Strategies', location: 'Bloomington, MN', start: '2023-08', end: '2023-09' },
+    { role: 'Teaching Assistant', org: 'University of Minnesota', team: 'Finance Fundamentals, Modeling Business Scenarios in Excel', location: 'Minneapolis, MN', start: '2022-09', end: '2024-12' }
   ] as { role: string; org: string; team?: string; location?: string; start: string; end: string }[],
 
   /* Grouped list in the About section, beside Experience. Empty the list to hide it. */
   skillsTitle: 'Skills',
-  /* Highlighted in the list: the core skills for ML engineering roles. Names
+  /* Highlighted in the list: the core skills. Names
      must match items below exactly. */
-  keySkills: ['PyTorch', 'LangChain', 'Python', 'C++', 'SQL', 'FastAPI', 'Azure', 'Docker', 'Kubernetes', 'CI/CD', 'Grafana', 'Snowflake'],
+  keySkills: ['Python', 'SQL', 'Java', 'Microsoft Excel', 'Power BI', 'GCP (BigQuery)'],
   skills: [
-    { group: 'AI / ML', items: ['PyTorch', 'TensorFlow', 'LangChain', 'Google ADK'] },
-    { group: 'Backend', items: ['Python', 'Go', 'C++', 'SQL', 'FastAPI'] },
-    { group: 'Frontend', items: ['Streamlit', 'Dash', 'ReactJS'] },
-    { group: 'Cloud', items: ['AWS', 'Azure', 'Kubernetes', 'Docker', 'CI/CD', 'Grafana', 'Jenkins'] },
-    { group: 'Data', items: ['Snowflake', 'PostgreSQL', 'Redis', 'MySQL', 'InfluxDB'] },
-    { group: 'Tooling', items: ['Claude Code', 'GitHub Copilot'] }
+    { group: 'Programming', items: ['SQL', 'Python', 'Java', 'C', 'Assembly', 'OCaml'] },
+    { group: 'Libraries', items: ['Pandas', 'NumPy', 'Matplotlib'] },
+    { group: 'Tools', items: ['Microsoft Excel', 'Power BI', 'GCP (BigQuery)', 'Git'] },
+    { group: 'Finance', items: ['Financial Modeling', 'Forecasting', 'DCF', 'WACC', 'CAPM', 'Bloomberg', 'Morningstar'] },
+    { group: 'Audit', items: ['ITGC', 'SOX', 'SDLC'] }
   ],
 
   contact: {

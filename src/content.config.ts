@@ -6,21 +6,12 @@ import { z } from 'astro/zod';
    `data:` and other schemes that could run code when clicked. */
 const webUrl = z.url({ protocol: /^https?$/ });
 
-/* The ML stack, bottom to top: math/research fundamentals, through building and
-   tuning models, serving them, deploying to constrained hardware, the platform
-   tooling that glues it together, evaluating it, up to the agents and apps
-   users actually touch. Order here drives the category filter's order on the
-   Projects page. */
+/* Project categories. Order here drives the category filter's order on the
+   Projects page; a tab shows only if at least one project uses it. */
 export const CATEGORIES = [
-  'Foundation',
-  'Models',
-  'Post-training',
-  'Inference',
-  'On-device',
-  'Platform',
-  'Evaluation',
-  'Agents',
-  'Apps'
+  'Data Analysis',
+  'Financial Modeling',
+  'Risk Analysis'
 ] as const;
 
 const chart = z.object({
@@ -51,7 +42,7 @@ const projects = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/projects' }),
   schema: ({ image }) => z.object({
     name: z.string(),
-    categories: z.array(z.enum(CATEGORIES)).min(1), // one or more ML stack layers
+    categories: z.array(z.enum(CATEGORIES)).min(1), // one or more of CATEGORIES
     year: z.number().int(),
     status: z.string(), // 'Live', 'In progress', 'Complete', 'Archived'
     featured: z.boolean().default(false),
