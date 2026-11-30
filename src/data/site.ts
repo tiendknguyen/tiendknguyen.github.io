@@ -32,7 +32,7 @@ export const SITE = {
   },
 
   home: {
-    headline: 'Strategic Finance, end to end.',
+    headline: 'Strategic Finance, End to End.',
     intro: 'Corporate Finance · Audit · Quantitative Analysis',
     featuredTitle: 'Projects.'
   },
